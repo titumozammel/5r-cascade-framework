@@ -1,6 +1,6 @@
 # 5R Cascade Framework
 
-## Question the demand before you optimize the activity.
+## Does the demand still serve its purpose?
 
 **Md. Mozammel Hoque**  
 *Independent Management Researcher · Originator of Human Energy Economics (HEE)*
@@ -9,31 +9,33 @@
 **Initial publication date: 31 October 2026**  
 [HEE Core](https://github.com/titumozammel/human-energy-economics) · [Author profile](https://github.com/titumozammel) · [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) · [OSF](https://github.com/titumozammel/operational-silence-framework) · [3C](https://github.com/titumozammel/3c-strategic-approach) · [5R Cascade](https://github.com/titumozammel/5r-cascade-framework) · [HEEn](https://github.com/titumozammel/human-energy-enablement) · [EES](https://github.com/titumozammel/execution-excellence-system)
 
-**In 60 seconds.** Before you make an activity faster, ask whether the demand behind it should exist. 5R gives you five options for any recurring demand: Remove, Reduce, Replace, Re-engineer or Retain. Examine the evidence, then choose the option or combination that fits. Retaining legitimate work is a valid decision. → [Use it today](#use-it-today)
+**In 60 seconds.** Before an activity is made faster, a useful question is whether the demand behind it should exist. 5R offers five options for any recurring demand: Remove, Reduce, Replace, Re-engineer or Retain. The evidence can show which option or combination fits. Retaining legitimate work is a valid decision. → [A situation to consider](#use-it-today)
 
-> **Status.** 5R comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. Try it in your context, and tell the author what you find.
+> **Status.** 5R comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. You are welcome to examine whether it fits your context, and to tell the author what you find.
 
-**Start here:** **[Use it today](#use-it-today)** is the front door: three questions and a worked example. Then use the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
+**A possible starting point:** **[A situation to consider](#use-it-today)** is the front door: three questions and a worked example. Other possible entry points include the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
 
 5R is readable on its own; cross-references exist because it is one of a family of companion frameworks, not a comprehensive method.
 
-## Use it today
+<a id="use-it-today"></a>
 
-You do not need to know the rest of HEE to use this card. Start with one situation from your own work.
+## A situation to consider
 
-**Use it when:** you already know a recurring demand exists and need to decide what should happen to it.
+This short section offers questions and an invented example. It can be read independently of the rest of HEE.
 
-**Start with context:** When, what, and where is the demand? The same demand can warrant a different disposition in a different context. ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+**Where it may fit:** you already know a recurring demand exists and need to decide what should happen to it.
 
-**Ask:**
+**Context to consider:** When, what, and where is the demand? The same demand can warrant a different disposition in a different context. ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+
+**Questions to consider:**
 
 1. Should it exist at all? (**Remove**)
 2. If yes, can it consume less? (**Reduce**) Can a simpler mechanism serve the purpose? (**Replace**)
 3. Why does it keep arising? (**Re-engineer**) What must stay and be protected? (**Retain**)
 
-**First step this week:** Pick one thing to simplify. Write what it protects, what it improves, and what it could put at risk. Then choose the smallest safe step.
+**A possible first step:** One thing to simplify: what does it protect, improve, or put at risk? What is the smallest safe step?
 
-**You get:** a decision for each part of the demand, a named destination for any time released, and a review date.
+**What you may find:** a decision for each part of the demand, a named destination for any time released, and a review date.
 
 ### Explained by example **[Illustrative]**
 
@@ -41,7 +43,7 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **The situation.** A weekly performance report has twelve sections. Three people spend a day each compiling it.
 
-**What I would do first.** Split the report into parts. The parts have different purposes, so they may get different answers.
+**What I would do first.** I would consider the report’s parts separately. The parts have different purposes, so they may get different answers.
 
 **What I would decide, part by part.**
 - *Seven sections:* nobody can say who uses them, so use and purpose are Unknown (not evidence that there is none). A candidate to **Remove** only after the recipients are asked; any interim trial (stop for four weeks, restore if asked) follows the [trial rule](#remove).
@@ -55,9 +57,9 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **Where it does not fit:** 5R decides what should happen to a demand. It does not carry out the change, release capacity, or create value by itself. If you do not yet know whether the demand is necessary, start with [OSF](https://github.com/titumozammel/operational-silence-framework#use-it-today).
 
-**A useful next step:** before you act, check your decision against the four [Decision Point](#the-decision-point) assessments; afterwards record in a few lines what you saw, what you changed, and what you will check next cycle, then look again.
+The four [Decision Point](#the-decision-point) assessments offer another perspective. A brief review note could capture observations, changes and questions for the next cycle.
 
-**Go deeper:** [The five dispositions](#the-five-dispositions) · [Choosing a disposition](#choosing-a-disposition) · [One case from question to review](#one-case-from-question-to-review)
+**Further exploration:** [The five dispositions](#the-five-dispositions) · [Choosing a disposition](#choosing-a-disposition) · [One case from question to review](#one-case-from-question-to-review)
 
 **Not sure this is the right tool?** [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each. · [HEE Core](https://github.com/titumozammel/human-energy-economics)
 
@@ -70,19 +72,19 @@ Every organization has work that keeps coming back. This guide shows where to en
 | Audience | What you can take away | Start here | First useful step | Suggested time |
 | --- | --- | --- | --- | --- |
 | **Board and audit committee** | A way to ask “was this control, report, or approval removed for a reason we can inspect?” | [Owner view: one page](#owner-view-one-page). Then skim: [Before changing anything: necessity and legitimacy](#before-changing-anything-necessity-and-legitimacy) | Ask for the disposition record and stop rule before approving removal of any control | 10 min |
-| **CEO, C-suite, and owners** | One recurring demand, a necessity check, a candidate disposition, and a named destination for any capacity released | [Use it today](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [The Decision Point](#the-decision-point) | Pick one recurring demand and name its owner | 15 min |
+| **CEO, C-suite, and owners** | One recurring demand, a necessity check, a candidate disposition, and a named destination for any capacity released | [A situation to consider](#use-it-today), [Owner view: one page](#owner-view-one-page). Then skim: [The Decision Point](#the-decision-point) | Pick one recurring demand and name its owner | 15 min |
 | **Operations managers and team leaders** | A demand split into parts, a disposition for each part, and a first reversible step | [One case from question to review](#one-case-from-question-to-review), [Choosing a disposition](#choosing-a-disposition). Then skim: [The five dispositions](#the-five-dispositions) | Take one weekly report, approval, or chase and walk it through the order of questions | 25 min |
 | **Practitioners and consultants** | A repeatable record that separates a change in activity from what happens to capacity | [Choosing a disposition](#choosing-a-disposition), [The disposition record](#the-disposition-record). Then skim: [Release, protection, and redirection](#release-protection-and-redirection), [Working principles](#working-principles) | Fill in the disposition record for one demand with a client or team | 40 min |
 | **Researchers** | Open questions and how 5R could be tested | [Open questions](#research-agenda-and-tests), then [5R: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#5r-research-agenda-and-tests) in Research notes | Choose one open question and plan a fair test | 30 min |
-| **New to HEE** | The difference between a demand, an activity, a disposition, and a result | [Use it today](#use-it-today), [The five dispositions](#the-five-dispositions). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one demand of your own | 10 min |
+| **New to HEE** | The difference between a demand, an activity, a disposition, and a result | [A situation to consider](#use-it-today), [The five dispositions](#the-five-dispositions). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one demand of your own | 10 min |
 
 *Times are suggestions, not measurements. The first useful step is a suggestion; the decision stays yours.*
 
 **Also useful for any role:** [The Decision Point](#the-decision-point) for judging a decision, and [HEE in four questions](#hee-in-four-questions) for the HEE frame before the detail here.
 
-**First step for every role:** write one line each for your Time, Object, and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then use the role row that fits.
+**A possible starting point for any role:** a brief line each for Time, Object and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then the role row that fits.
 
-**Only five minutes?** Read [Use it today](#use-it-today), then the worked example inside it.
+**For a brief visit,** [A situation to consider](#use-it-today) and then the worked example inside it offer a possible starting point.
 
 **You can defer on a first reading:** the Related approaches note and the Open questions, unless you are a researcher. Read the evidence-status summary before applying the guidance.
 
@@ -131,7 +133,7 @@ Read in sequence only if useful. Follow the question map when you have a specifi
 
 **The simplest leadership test [H]:** *What should stop? What capacity will that release? Where should it go? What happened as a result?*
 
-**Ask your team for:** the demand split into parts; the necessity evidence for each; the disposition chosen and the alternatives kept open; what is Unknown; the baseline and whether it is measured or estimated; the destination and owner of any release.
+**Questions for a team conversation:** the demand split into parts; the necessity evidence for each; the disposition chosen and the alternatives kept open; what is Unknown; the baseline and whether it is measured or estimated; the destination and owner of any release.
 
 **Do not:** reduce a demand before asking whether it should exist; remove a control because it is slow; replace a mechanism before asking whether its demand is legitimate; treat saved time as usable capacity or as value. A disposition is a decision, not a result: the capacity it releases is not yet usable capacity, and what happens to it is a separate question.
 
@@ -139,9 +141,9 @@ What 5R has and has not shown is in the [evidence status](#status-and-evidence) 
 
 ## Find your question
 
-| Question | Primary function | Asked by | Answered in | Decision it unlocks |
+| Question | Primary function | Asked by | Answered in | Decision it may inform |
 | --- | --- | --- | --- | --- |
-| Is this the right tool for my situation? | Choose a tool | All readers | [Use it today](#use-it-today): when to use 5R, three questions, and a worked example | Whether to use 5R or open another tool |
+| Is this the right tool for my situation? | Choose a tool | All readers | [A situation to consider](#use-it-today): when to use 5R, three questions, and a worked example | Whether to use 5R or open another tool |
 | What exactly does 5R help me decide? | Define scope | All readers | [Status and evidence](#status-and-evidence); [central question](#the-question-5r-answers) | Whether 5R is a suitable starting point |
 | Should this recurring work exist? | Test existence | Owner, process lead | [Remove](#remove): when removal is a candidate, and a reversible trial; [Before changing anything](#before-changing-anything-necessity-and-legitimacy): necessity and legitimacy first | Whether to stop, suspend, or investigate |
 | The work is needed but costs too much | Lower consumption | Manager, process lead | [Reduce](#reduce): levers that lower consumption while keeping the purpose | Which lever lowers the cost and preserves the purpose |
@@ -154,7 +156,7 @@ What 5R has and has not shown is in the [evidence status](#status-and-evidence) 
 | How do four decision concepts apply to this choice? | Separate assessments | Owner, learner, auditor | [The Decision Point](#the-decision-point) | What to improve and what evidence to review |
 | What do the practice cases establish about 5R? | Judge practice evidence | Researcher, practitioner | [Case studies](#relationship-to-the-hee-case-studies-practice-record) | Whether an example informs a hypothesis or needs a new test |
 | What would support, narrow, or falsify 5R? | Design a fair test | Researcher | [Open questions](#research-agenda-and-tests) | Which study to run and what claim to revise |
-| Which HEE repository should I read next? | Route onward | All readers | [Go further](#go-further) | Where to continue without reading every repository |
+| Which HEE repository should I read next? | Route onward | All readers | [Further exploration](#go-further) | Where to continue without reading every repository |
 
 *Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.*
 
@@ -557,13 +559,15 @@ These questions are still open. Each needs a fair test before 5R can claim more 
 - Does Replace create new demand that cancels the saving?
 - Can readers find what they need faster in this guide?
 
-The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire 5R are in Research notes: [5R: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#5r-research-agenda-and-tests). You do not need them to use 5R. To try 5R in your own setting now, use the learner exercise in [Go further](#go-further).
+The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire 5R are in Research notes: [5R: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#5r-research-agenda-and-tests). You do not need them to use 5R. To try 5R in your own setting now, use the learner exercise in [Further exploration](#go-further).
 
 <a id="disposition-coding-sheet-and-first-reliability-check"></a>
 The coding sheet and first reliability check are in Research notes: [5R coding material](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#disposition-coding-sheet-and-first-reliability-check).
 
 
-## Go further
+<a id="go-further"></a>
+
+## Further exploration
 
 Choose the destination that answers your next question. You need not read every repository.
 
